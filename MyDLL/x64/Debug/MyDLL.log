@@ -1,0 +1,5 @@
+﻿  dllmain.c
+D:\PaiVo\CProject\Injector\MyDLL\dllmain.c(1,1): warning C4819: The file contains a character that cannot be represented in the current code page (936). Save the file in Unicode format to prevent data loss
+  MyDLL.vcxproj -> D:\PaiVo\CProject\Injector\x64\Debug\MyDLL.dll
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

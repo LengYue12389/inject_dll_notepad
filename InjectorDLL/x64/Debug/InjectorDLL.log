@@ -1,0 +1,7 @@
+﻿  start.c
+D:\PaiVo\CProject\Injector\InjectorDLL\start.c(28,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'HANDLE'
+D:\PaiVo\CProject\Injector\InjectorDLL\start.c(28,9): warning C4313: 'printf': '%d' in format string conflicts with argument 1 of type 'HANDLE'
+  LINK : D:\PaiVo\CProject\Injector\x64\Debug\InjectorDLL.exe not found or not built by the last incremental link; performing full link
+  InjectorDLL.vcxproj -> D:\PaiVo\CProject\Injector\x64\Debug\InjectorDLL.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

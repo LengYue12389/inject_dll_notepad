@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PaiVo\\CProject\\Injector\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AF7753E0-23D0-46AB-86EC-FFF34AEF6713}|InjectorDLL\\InjectorDLL.vcxproj|D:\\PaiVo\\CProject\\Injector\\InjectorDLL\\start.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AF7753E0-23D0-46AB-86EC-FFF34AEF6713}|InjectorDLL\\InjectorDLL.vcxproj|solutionrelative:InjectorDLL\\start.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D12ED4CF-6642-454B-B33D-8A5E59F5C7BD}|MyDLL\\MyDLL.vcxproj|D:\\PaiVo\\CProject\\Injector\\MyDLL\\dllmain.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D12ED4CF-6642-454B-B33D-8A5E59F5C7BD}|MyDLL\\MyDLL.vcxproj|solutionrelative:MyDLL\\dllmain.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dllmain.c",
+              "DocumentMoniker": "D:\\PaiVo\\CProject\\Injector\\MyDLL\\dllmain.c",
+              "RelativeDocumentMoniker": "MyDLL\\dllmain.c",
+              "ToolTip": "D:\\PaiVo\\CProject\\Injector\\MyDLL\\dllmain.c",
+              "RelativeToolTip": "MyDLL\\dllmain.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-05-23T16:51:16.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "start.c",
+              "DocumentMoniker": "D:\\PaiVo\\CProject\\Injector\\InjectorDLL\\start.c",
+              "RelativeDocumentMoniker": "InjectorDLL\\start.c",
+              "ToolTip": "D:\\PaiVo\\CProject\\Injector\\InjectorDLL\\start.c",
+              "RelativeToolTip": "InjectorDLL\\start.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-05-23T07:42:38.407Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
